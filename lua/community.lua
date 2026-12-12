@@ -5,6 +5,7 @@ return {
   { import = "astrocommunity.pack.bash" },
   { import = "astrocommunity.pack.ps1" },
   { import = "astrocommunity.pack.markdown" },
+  { import = "astrocommunity.pack.prettier" },
   { import = "astrocommunity.pack.json" },
   -- C#: lua/plugins/easy-dotnet.lua (replaces astrocommunity.pack.cs)
 
